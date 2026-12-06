@@ -1,17 +1,11 @@
 {
   "name": "emc-nodejs-app",
   "version": "1.0.0",
-  "description": "A EMC Node.js app for Docker demo",
+  "description": "Simple Node.js app for Jenkins + SonarQube + Docker CI/CD pipeline",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "mocha"
+    "test": "node --test"
   },
-  "author": "Venki",
-  "license": "EMC",
-  "devDependencies": {
-    "chai": "^4.3.7",
-    "mocha": "^10.2.0",
-    "supertest": "^6.3.3"
-  }
+  "license": "MIT"
 }
